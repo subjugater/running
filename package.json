@@ -1,0 +1,22 @@
+{
+  "name": "strava-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Strava API",
+  "type": "module",
+  "bin": {
+    "strava-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node build/index.js",
+    "setup-oauth": "node build/setup-oauth.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
